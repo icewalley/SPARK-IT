@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  emqx:
+    image: emqx:5.5.0
+    container_name: eudis_emqx_broker
+    ports:
+      - 1883:1883        # MQTT TCP
+      - 8083:8083        # MQTT WebSockets 
+      - 18083:18083      # EMQX Dashboard
+    environment:
+      EMQX_DASHBOARD__DEFAULT_PASSWORD: admin
+    volumes:
+      - emqx-data:/opt/emqx/data
+      
+  pubsub-emulator:
+    image: gcr.io/google.com/cloudsdktool/cloud-sdk:450.0.0-emulators
+    container_name: eudis_pubsub_emulator
+    expose:
+      - "8085"
+    ports:
+      - 8085:8085
+    command: gcloud beta emulators pubsub start --host-port=0.0.0.0:8085 --project=eudis-mesh-hackathon
+
+volumes:
+  emqx-data:

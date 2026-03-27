@@ -1,0 +1,2 @@
+google-cloud-pubsub==2.20.2
+paho-mqtt==1.6.1
