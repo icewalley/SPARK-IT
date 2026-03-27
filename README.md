@@ -40,7 +40,9 @@ Varde C2 og Edge AI Mesh-nettverket representerer en heldigital, LPI (Low Probab
 
 ---
 
-## 📜 Lisens (GNU GPLv3)
+## 📜 Opphavsrett og Lisens (GNU GPLv3)
+**Rettighetene tilhører Forsvaret, HV-01 Sensorområde.**
+
 Dette prosjektet er stolt utgitt under **GNU General Public License v3.0**. 
 Dette betyr at koden forblir fri og tilgjengelig for alle. Vi utfordrer hele det europeiske innovasjonsmiljøet til å ta koden, forbedre den, gaffel ("fork") den, og – kritisk nok – *dele fremskrittene tilbake med fellesskapet*. Sammen er vi sterkere.
 

@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+.env*
+.DS_Store
+venv/
+__pycache__/
+*.pyc
+*.log
+nordic_edge_node/build/
